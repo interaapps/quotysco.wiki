@@ -1,4 +1,4 @@
-# API
+# API-Docs (Under construction)
 You want to get posts, blogs or other data from Quotysco or build an own client? Here you are right!
 
 ## Models
@@ -29,3 +29,10 @@ The models are marked as following: $model.MODEL (Example: $model.Blog). Array o
 We use Bearer Tokens for authorization
 
 `Authorization: Bearer <You API-Key>`
+
+### Routes
+- /api/v1
+    - /blogs
+        - /{name}: $model.Blog
+    - /posts
+        - /{blog_name}/{post_url}: $model.Post
